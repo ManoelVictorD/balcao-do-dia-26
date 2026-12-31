@@ -15,8 +15,8 @@ const TETO_LINHAS = 800;
 const ORDEM_CASCATA = [
   "fontes-tokens.css",
   "casca.css",
-  "mesa-ficha.css",
-  "ficha-etiquetas.css",
+  "mesa-recibo.css",
+  "terminal-cupons.css",
   "placar-decisoes.css",
   "bilhete-livro.css",
   "responsivo.css",

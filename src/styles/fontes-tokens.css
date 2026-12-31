@@ -28,6 +28,7 @@
   --recusar: #b3261e;
   --linha: #cdbb8d;
   --raio: 8px;
+  --alvo-tecla: 72px;
   --esp-1: 6px; --esp-2: 10px; --esp-3: 16px; --esp-4: 24px; --esp-5: 36px;
   --fonte-titulo: "Archivo Variable", system-ui, sans-serif;
   --fonte-texto: "Archivo Variable", system-ui, sans-serif;

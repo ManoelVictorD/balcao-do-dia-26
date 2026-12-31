@@ -2,7 +2,7 @@
   display: grid; grid-template-columns: repeat(4, 1fr);
   gap: var(--esp-2); margin-bottom: var(--esp-3);
 }
-button.decisao { min-height: 64px; font-size: 1.02rem; color: var(--papel); }
+button.decisao { min-height: var(--alvo-tecla); font-size: 1.02rem; color: var(--papel); }
 button.decisao-trocar { background: var(--trocar); border-color: var(--trocar); }
 button.decisao-consertar { background: var(--consertar); border-color: var(--consertar); }
 button.decisao-devolver { background: var(--devolver); border-color: var(--devolver); }

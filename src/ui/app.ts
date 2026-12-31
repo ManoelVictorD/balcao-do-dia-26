@@ -90,6 +90,17 @@ export function montarApp(raiz: HTMLElement): void {
     desenhar();
   }
 
+  // Atalhos do balcão: teclas 1 a 4 decidem na ordem das teclas de
+  // decisão, sem disparar enquanto a pessoa digita num campo.
+  document.addEventListener("keydown", (evento) => {
+    const alvo = evento.target as HTMLElement | null;
+    if (alvo && ["INPUT", "SELECT", "TEXTAREA"].includes(alvo.tagName)) return;
+    if (evento.key === "1") decidir("trocar");
+    else if (evento.key === "2") decidir("consertar");
+    else if (evento.key === "3") decidir("devolver");
+    else if (evento.key === "4") decidir("recusar");
+  });
+
   function decidir(escolha: Decisao): void {
     if (!partida || fase !== "jogando") return;
     const feitas = conferencias.filter(Boolean).length;
@@ -221,9 +232,11 @@ export function montarApp(raiz: HTMLElement): void {
       });
       caixa.append(conf);
       const decisoes = el("div", "decisoes");
-      for (const decisao of DECISOES) {
-        decisoes.append(botao(`decisao decisao-${decisao}`, ROTULOS[decisao], () => decidir(decisao)));
-      }
+      DECISOES.forEach((decisao, i) => {
+        const tecla = botao(`decisao decisao-${decisao}`, `${i + 1} · ${ROTULOS[decisao]}`, () => decidir(decisao));
+        tecla.setAttribute("aria-keyshortcuts", String(i + 1));
+        decisoes.append(tecla);
+      });
       caixa.append(decisoes);
       caixa.append(botao("secundario", "Pausar a fila", () => { fase = "pausa"; desenhar(); }));
     }
