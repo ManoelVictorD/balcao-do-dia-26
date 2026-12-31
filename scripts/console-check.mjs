@@ -32,7 +32,7 @@ pagina.on("pageerror", (erro) => mensagens.push(`pageerror: ${erro.message}`));
 pagina.on("requestfailed", (req) => mensagens.push(`requestfailed: ${req.url()}`));
 
 await pagina.goto(url, { waitUntil: "networkidle" });
-await pagina.waitForSelector(".marca-nome");
+await pagina.waitForSelector(".marca h1");
 await pagina.getByRole("button", { name: /Sessão curta/ }).click();
 for (let i = 0; i < 6; i += 1) {
   await pagina.getByRole("button", { name: /Trocar agora/ }).click();

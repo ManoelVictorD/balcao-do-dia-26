@@ -1,7 +1,7 @@
 # Segurança
 
 Reporte vulnerabilidade pelo canal privado do GitHub:
-https://github.com/ManoelVictorD/balcao-do-dia-26/security/adetiquetaies/new
+https://github.com/ManoelVictorD/balcao-do-dia-26/security/advisories/new
 
 Não abra issue pública com detalhe explorável antes da correção. O
 retorno inicial acontece em até 7 dias. Este é um jogo estático, sem

@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import { montarApp } from "../src/ui/app";
 
 function montar(): HTMLElement {
@@ -88,6 +88,37 @@ describe("interface", () => {
     busca2.value = "termo-que-nao-existe";
     busca2.dispatchEvent(new Event("input", { bubbles: true }));
     expect(raiz.textContent).toContain("Nenhum caso encontrado");
+  });
+
+  it("atalhos 1 a 4 decidem e tecla em campo não decide", () => {
+    const raiz = montar();
+    clicarPorTexto(raiz, "Fila curta");
+    const caixa = raiz.querySelector<HTMLInputElement>(".conferencia input")!;
+    caixa.dispatchEvent(new KeyboardEvent("keydown", { key: "1", bubbles: true }));
+    expect(raiz.textContent).toContain("Cliente 1 de 6");
+    expect(raiz.textContent).not.toMatch(/Decisão (certa|errada)/);
+    for (const tecla of ["1", "2", "3", "4"]) {
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: tecla, bubbles: true }));
+      expect(raiz.textContent).toMatch(/Decisão (certa|errada)/);
+      clicarPorTexto(raiz, "Chamar o próximo cliente");
+    }
+    document.dispatchEvent(new KeyboardEvent("keydown", { key: "9", bubbles: true }));
+    expect(raiz.textContent).toContain("Cliente 5 de 6");
+  });
+
+  it("relógio da fila avança jogando e filtro de casos muda a lista", () => {
+    vi.useFakeTimers();
+    try {
+      const raiz = montar();
+      clicarPorTexto(raiz, "Fila curta");
+      vi.advanceTimersByTime(3000);
+      expect(raiz.textContent).toContain("Tempo de fila: 3s");
+      clicarPorTexto(raiz, "Casos e regras");
+      clicarPorTexto(raiz, "Recusar explicando");
+      expect(raiz.querySelector(".filtro.ativo")?.textContent).toContain("Recusar");
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it("histórico ilegível mostra erro com recuperação", () => {
