@@ -189,10 +189,10 @@ async function main() {
       });
       await pagina.goto(base, { waitUntil: "networkidle" });
       // Estado carregando: presente no HTML servido com aria-busy.
-      const html = await pagina.content();
+      const html = await (await pagina.request.get(base)).text();
       consertar(
         `${nome} estado carregando no HTML`,
-        html.includes('data-estado="pronto"') || html.includes("Carregando"),
+        html.includes('data-estado="carregando"') && html.includes("Carregando"),
       );
       await pagina.waitForSelector(".marca h1");
       await pagina.getByRole("button", { name: /Turno completo/ }).click();
@@ -269,6 +269,8 @@ async function main() {
       await pagina.evaluate(() =>
         window.localStorage.setItem("balcao-do-dia-26:historico:v1", "{quebrado"),
       );
+      await pagina.reload({ waitUntil: "networkidle" });
+      await pagina.waitForSelector(".marca h1");
       await pagina.getByRole("button", { name: "Histórico" }).click();
       consertar("estado erro do histórico", (await pagina.locator(".erro").count()) === 1);
       await pagina.getByRole("button", { name: /Limpar histórico ilegível/ }).click();
