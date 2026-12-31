@@ -33,15 +33,15 @@ pagina.on("requestfailed", (req) => mensagens.push(`requestfailed: ${req.url()}`
 
 await pagina.goto(url, { waitUntil: "networkidle" });
 await pagina.waitForSelector(".marca h1");
-await pagina.getByRole("button", { name: /Sessão curta/ }).click();
+await pagina.getByRole("button", { name: /Fila curta/ }).click();
 for (let i = 0; i < 6; i += 1) {
   await pagina.getByRole("button", { name: /Trocar agora/ }).click();
   await pagina
-    .getByRole("button", { name: i === 5 ? /Fechar o treino/ : /Próxima cena/ })
+    .getByRole("button", { name: /Chamar o próximo cliente/ })
     .click();
 }
-await pagina.getByRole("button", { name: "Cenas e fonte" }).click();
-await pagina.getByRole("button", { name: "Meu histórico" }).click();
+await pagina.getByRole("button", { name: "Casos e regras" }).click();
+await pagina.getByRole("button", { name: "Histórico" }).click();
 await navegador.close();
 
 if (mensagens.length > 0) {
