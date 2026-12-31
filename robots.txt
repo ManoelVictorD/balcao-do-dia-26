@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manoelvictord.github.io/balcao-do-dia-26/sitemap.xml

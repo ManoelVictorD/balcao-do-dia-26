@@ -1,0 +1,35 @@
+/* Balcão do Dia 26: manhã de loja no dia 26, balcão de madeira,
+   etiqueta laranja, papel de nota e verde de avental. Tokens
+   versionados, nunca paleta Armadaine, nunca o modelo. */
+@font-face {
+  font-family: "Archivo Variable";
+  src: url("../../node_modules/@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 900; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono Variable";
+  src: url("../../node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 900; font-style: normal; font-display: swap;
+}
+:root {
+  --papel: #fff8ea;
+  --papel-2: #f3e5c3;
+  --fundo: #e8f3ee;
+  --tinta: #1f2a1e;
+  --tinta-suave: #4d5a4a;
+  --balcao: #14532d;
+  --balcao-claro: #1e6b3a;
+  --madeira: #7a4a21;
+  --etiqueta: #d95d26;
+  --caneta: #1d4e89;
+  --trocar: #1e6b3a;
+  --consertar: #1d4e89;
+  --devolver: #8a5a00;
+  --recusar: #b3261e;
+  --linha: #cdbb8d;
+  --raio: 8px;
+  --esp-1: 6px; --esp-2: 10px; --esp-3: 16px; --esp-4: 24px; --esp-5: 36px;
+  --fonte-titulo: "Archivo Variable", system-ui, sans-serif;
+  --fonte-texto: "Archivo Variable", system-ui, sans-serif;
+  --fonte-numero: "JetBrains Mono Variable", ui-monospace, monospace;
+}

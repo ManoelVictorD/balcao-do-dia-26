@@ -1,0 +1,10 @@
+/* Bilhete de troca e livro de registro: detalhes da ficha. */
+.ficha-cliente::before {
+  content: "FICHA DO CLIENTE";
+  display: inline-block; font-family: var(--fonte-numero);
+  font-size: 0.72rem; letter-spacing: 0.14em; font-weight: 800;
+  color: var(--etiqueta); border: 2px solid var(--etiqueta);
+  border-radius: var(--raio); padding: 2px var(--esp-2);
+  transform: rotate(-1.5deg); margin-bottom: var(--esp-2);
+}
+.caso-estudo h3 { margin-top: 0; font-family: var(--fonte-titulo); }

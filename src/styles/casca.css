@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--fonte-texto); color: var(--tinta);
+  background: repeating-linear-gradient(to bottom, transparent 0 47px, var(--papel-2) 47px 48px), var(--fundo);
+  font-size: 16px; line-height: 1.5;
+}
+:focus-visible { outline: 3px solid var(--etiqueta); outline-offset: 2px; }
+button, input { font: inherit; }
+button {
+  min-height: 48px; border-radius: var(--raio); cursor: pointer;
+  padding: var(--esp-2) var(--esp-3); font-weight: 700;
+  border: 2px solid var(--balcao); background: var(--balcao); color: var(--papel);
+}
+button:hover { background: var(--balcao-claro); }
+button.secundario { background: transparent; color: var(--balcao); }
+button.secundario:hover { background: var(--papel-2); }
+.pular {
+  position: absolute; left: var(--esp-3); top: -60px; z-index: 10;
+  background: var(--balcao); color: var(--papel); padding: var(--esp-2) var(--esp-3);
+}
+.pular:focus { top: var(--esp-3); }
+.pagina { max-width: 1180px; margin: 0 auto; padding: var(--esp-4); }
+.topo-balcao {
+  background: linear-gradient(180deg, var(--balcao), var(--balcao-claro));
+  color: var(--papel); border-radius: var(--raio);
+  border-bottom: 10px solid var(--madeira);
+  padding: var(--esp-4) var(--esp-5);
+  display: flex; flex-wrap: wrap; gap: var(--esp-4);
+  align-items: flex-end; justify-content: space-between;
+}
+.kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; font-weight: 800; margin: 0; }
+.topo-balcao h1 { font-family: var(--fonte-titulo); font-size: 2.6rem; margin: var(--esp-1) 0; line-height: 1.05; }
+.subtitulo { max-width: 58ch; margin: 0; }
+.secoes { display: flex; gap: var(--esp-2); flex-wrap: wrap; }
+button.secao { background: transparent; border-color: var(--papel); color: var(--papel); }
+button.secao.ativa { background: var(--etiqueta); border-color: var(--etiqueta); }
+.aviso-fonte {
+  background: var(--papel); border-left: 6px solid var(--etiqueta);
+  padding: var(--esp-3); border-radius: var(--raio); margin: var(--esp-3) 0;
+}
+.painel {
+  background: var(--papel); border: 1.5px solid var(--linha);
+  border-radius: var(--raio); padding: var(--esp-4);
+}
+.painel h2 { font-family: var(--fonte-titulo); margin-top: 0; }
+.rodape { color: var(--tinta-suave); margin-top: var(--esp-4); }
+.carregando-texto { font-weight: 700; padding: var(--esp-4); }
+.vazio { border: 2px dashed var(--linha); border-radius: var(--raio); padding: var(--esp-3); }
+.erro { border-left: 6px solid var(--recusar); padding: var(--esp-2) var(--esp-3); font-weight: 700; }

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Jogo de treino do balcão de trocas do dia 26: confira etiqueta, nota e promessa e decida trocar, consertar, devolver ou recusar, com a regra do CDC em cada cena."
+    />
+    <meta name="theme-color" content="#14532d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Balcão do Dia 26: troque, conserte, devolva ou recuse com a regra" />
+    <meta property="og:description" content="Fila de trocas do dia 26: defeito, arrependimento, promessa e gosto, cada um com a sua regra. Treino em linguagem simples." />
+    <meta property="og:url" content="https://manoelvictord.github.io/balcao-do-dia-26/" />
+    <meta property="og:image" content="https://manoelvictord.github.io/balcao-do-dia-26/screenshots/jogo-desktop.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Balcão do Dia 26",
+        "url": "https://manoelvictord.github.io/balcao-do-dia-26/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "pt-BR",
+        "description": "Jogo de treino do balcão de trocas: confira etiqueta, nota e promessa antes de decidir.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Balcão do Dia 26: troque, conserte, devolva ou recuse com a regra</title>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o jogo</a>
+    <div id="app" data-estado="carregando" aria-busy="true">
+      <p class="carregando-texto" role="status">
+        Carregando o balcão de treino...
+      </p>
+    </div>
+    <noscript>
+      <p>
+        Este jogo precisa de JavaScript para jogar as cenas. Sem ele, leia o
+        resumo no README do repositório: troca por gosto em loja física não é obrigação sem promessa, arrependimento fora da loja vale 7 dias e defeito tem 30 ou 90 dias para reclamar (CDC).
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

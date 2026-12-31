@@ -1,0 +1,29 @@
+.decisoes {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: var(--esp-2); margin-bottom: var(--esp-3);
+}
+button.decisao { min-height: 64px; font-size: 1.02rem; color: var(--papel); }
+button.decisao-trocar { background: var(--trocar); border-color: var(--trocar); }
+button.decisao-consertar { background: var(--consertar); border-color: var(--consertar); }
+button.decisao-devolver { background: var(--devolver); border-color: var(--devolver); }
+button.decisao-recusar { background: var(--recusar); border-color: var(--recusar); }
+.retorno {
+  border-radius: var(--raio); padding: var(--esp-3);
+  margin-bottom: var(--esp-3); border: 2px solid var(--linha);
+  background: var(--fundo);
+}
+.retorno.certo { border-color: var(--trocar); }
+.retorno.errado { border-color: var(--recusar); }
+.patente { font-family: var(--fonte-titulo); font-size: 1.8rem; font-weight: 800; color: var(--balcao); }
+.numeros-fim {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: var(--esp-2); margin: var(--esp-3) 0;
+}
+.numero-fim {
+  border: 1.5px solid var(--linha); border-top: 6px solid var(--etiqueta);
+  border-radius: var(--raio); padding: var(--esp-2) var(--esp-3);
+  display: grid; background: var(--fundo);
+}
+.numero-fim .rotulo { text-transform: uppercase; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; }
+.numero-fim strong { font-family: var(--fonte-numero); font-size: 1.25rem; }
+.por-decisao { display: grid; gap: var(--esp-1); }

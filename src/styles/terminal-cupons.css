@@ -1,0 +1,23 @@
+.turno {
+  display: block; width: 100%; text-align: left;
+  margin-bottom: var(--esp-2); background: var(--papel);
+  color: var(--balcao); border: 2px dashed var(--madeira);
+  font-size: 1.05rem; padding: var(--esp-3);
+}
+.turno:hover { background: var(--papel-2); }
+.regras-resumo { display: grid; gap: var(--esp-1); padding-left: var(--esp-4); }
+.campo-busca { display: grid; gap: var(--esp-1); font-weight: 700; margin-bottom: var(--esp-3); }
+.campo-busca input {
+  min-height: 48px; border: 1.5px solid var(--linha);
+  border-radius: var(--raio); padding: var(--esp-2); background: var(--fundo);
+  color: var(--tinta); width: 100%;
+}
+.filtros { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin-bottom: var(--esp-3); }
+button.filtro { background: transparent; color: var(--balcao); }
+button.filtro.ativo { background: var(--balcao); color: var(--papel); }
+.caso-estudo {
+  border: 1.5px solid var(--linha); border-left: 8px solid var(--etiqueta);
+  border-radius: var(--raio); padding: var(--esp-3); margin-bottom: var(--esp-2);
+  background: var(--fundo);
+}
+.lista-historico { display: grid; gap: var(--esp-1); font-family: var(--fonte-numero); }

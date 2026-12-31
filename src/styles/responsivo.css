@@ -1,0 +1,40 @@
+@media (max-width: 900px) {
+  .decisoes { grid-template-columns: repeat(2, 1fr); }
+  .numeros-fim { grid-template-columns: repeat(2, 1fr); }
+  .pagina { padding: var(--esp-3); }
+  .topo-balcao { padding: var(--esp-4); }
+  .topo-balcao h1 { font-size: 2rem; }
+}
+@media (max-width: 480px) {
+  .decisoes { grid-template-columns: 1fr; }
+  .dados-ficha { grid-template-columns: 1fr; }
+  button.decisao { min-height: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ficha-cliente::before { transform: none; }
+}
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  .topo-balcao, .painel, .ficha-cliente, .caso-estudo, .numero-fim, .retorno {
+    background: Canvas; color: CanvasText; border-color: CanvasText;
+  }
+  a { color: LinkText; }
+  button, button.secao, button.filtro, button.turno, button.decisao {
+    background: ButtonFace; color: ButtonText; border: 2px solid ButtonText;
+    forced-color-adjust: auto;
+  }
+  button.secao.ativa, button.filtro.ativo {
+    background: Highlight; color: HighlightText;
+  }
+  input, .campo-busca input {
+    background: Field; color: FieldText; border: 1.5px solid FieldText;
+  }
+  .kicker, .local, .pergunta-chave, .patente, .rodape, .subtitulo {
+    color: CanvasText;
+  }
+  .vazio, .erro, .aviso-fonte { background: Canvas; color: CanvasText; }
+  ::placeholder { color: GrayText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  ::selection { background: Highlight; color: HighlightText; }
+  .ficha-cliente::before { color: CanvasText; border-color: CanvasText; }
+}

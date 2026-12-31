@@ -1,0 +1,27 @@
+.barra-fila {
+  display: flex; flex-wrap: wrap; gap: var(--esp-3);
+  font-family: var(--fonte-numero); font-weight: 700;
+  border-bottom: 2px dashed var(--linha); padding-bottom: var(--esp-2);
+  margin-bottom: var(--esp-3);
+}
+.ficha-cliente {
+  background: var(--fundo); border: 1.5px solid var(--linha);
+  border-top: 8px solid var(--etiqueta); border-radius: var(--raio);
+  padding: var(--esp-4); margin-bottom: var(--esp-3);
+}
+.local { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.78rem; font-weight: 800; color: var(--madeira); margin: 0; }
+.ficha-cliente h2 { margin: var(--esp-1) 0; }
+.dados-ficha {
+  display: grid; grid-template-columns: auto 1fr; gap: var(--esp-1) var(--esp-3);
+  background: var(--papel); border: 1px solid var(--linha);
+  border-radius: var(--raio); padding: var(--esp-3);
+}
+.dados-ficha dt { font-weight: 800; }
+.dados-ficha dd { margin: 0; font-family: var(--fonte-numero); }
+.pergunta-chave { font-weight: 700; color: var(--caneta); }
+.conferencias {
+  border: 1.5px solid var(--linha); border-radius: var(--raio);
+  display: grid; gap: var(--esp-2); margin-bottom: var(--esp-3);
+}
+.conferencia { display: flex; gap: var(--esp-2); align-items: center; min-height: 44px; }
+.conferencia input { width: 22px; height: 22px; accent-color: var(--etiqueta); }
