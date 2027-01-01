@@ -33,6 +33,10 @@ CDC arts. 18, 26, 30 e 49, com contexto do Procon-SP via Agência Brasil e guias
 
 Node 24. `npm ci --ignore-scripts`, `npm run lint`, `npm run typecheck`, `npm run test:coverage`, `npm run build`. Motor puro em `src/core`, interface sem innerHTML, testes de unidade, interface, fuzz determinístico, pares de parâmetros, estilos e cores forçadas.
 
+A matriz de testes por camada (A65), com comando real de cada
+camada e N/A justificado, está em `docs/MATRIZ-TESTES.md`; o
+catálogo de ameaças A57 a A64 está em `THREAT-MODEL.md`.
+
 ## Segurança e privacidade
 
 Sem conta, sem rede com dado do usuário, histórico só no navegador com validação e teto de registros, CSP restritiva, texto sempre por textContent e scanners no CI. Detalhe em `THREAT-MODEL.md`.
