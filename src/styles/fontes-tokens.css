@@ -4,12 +4,12 @@
 @font-face {
   font-family: "Archivo Variable";
   src: url("../../node_modules/@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2") format("woff2-variations");
-  font-weight: 100 900; font-style: normal; font-display: swap;
+  font-weight: 100 900; font-style: normal; font-display: optional; /* CLS 2027-01-01: swap tardio movia o topo inteiro (0,4186 em tablet paisagem); optional nunca troca depois da primeira pintura */
 }
 @font-face {
   font-family: "JetBrains Mono Variable";
   src: url("../../node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations");
-  font-weight: 100 900; font-style: normal; font-display: swap;
+  font-weight: 100 900; font-style: normal; font-display: optional; /* CLS 2027-01-01: swap tardio movia o topo inteiro (0,4186 em tablet paisagem); optional nunca troca depois da primeira pintura */
 }
 :root {
   --papel: #fff8ea;

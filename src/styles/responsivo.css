@@ -2,7 +2,7 @@
   .decisoes { grid-template-columns: repeat(2, 1fr); }
   .numeros-fim { grid-template-columns: repeat(2, 1fr); }
   .pagina { padding: var(--esp-3); }
-  .topo-balcao { padding: var(--esp-4); }
+  .topo-balcao { padding: var(--esp-4); grid-template-columns: minmax(0, 1fr); }
   .topo-balcao h1 { font-size: 2rem; }
 }
 @media (max-width: 480px) {

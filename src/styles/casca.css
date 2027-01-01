@@ -26,12 +26,12 @@ button.secundario:hover { background: var(--papel-2); }
   color: var(--papel); border-radius: var(--raio);
   border-bottom: 10px solid var(--madeira);
   padding: var(--esp-4) var(--esp-5);
-  display: flex; flex-wrap: wrap; gap: var(--esp-4);
-  align-items: flex-end; justify-content: space-between;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-4);
+  align-items: flex-end;
 }
 .kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; font-weight: 800; margin: 0; }
 .topo-balcao h1 { font-family: var(--fonte-titulo); font-size: 2.6rem; margin: var(--esp-1) 0; line-height: 1.05; }
-.subtitulo { max-width: 58ch; margin: 0; }
+.subtitulo { max-width: 58ch; margin: 0; min-height: 4.5em; } /* reserva de 3 linhas: fonte de reserva e fonte final nao mudam a altura do topo */
 .secoes { display: flex; gap: var(--esp-2); flex-wrap: wrap; }
 button.secao { background: transparent; border-color: var(--papel); color: var(--papel); }
 button.secao.ativa { background: var(--etiqueta); border-color: var(--etiqueta); }
